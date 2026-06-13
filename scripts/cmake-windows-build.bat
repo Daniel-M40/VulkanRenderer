@@ -4,5 +4,6 @@
 where cmake >nul 2>nul || (echo CMake not found in PATH & exit /b 1)
 if "%VCPKG_ROOT%"=="" (echo VCPKG_ROOT not set & exit /b 1)
 
-cmake --preset x64-debug
-cmake --build out/build/x64-debug
+cd ../
+cmake --preset x64-vs
+cmake --build out/build/x64-vs
